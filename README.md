@@ -71,5 +71,3 @@ Tasks are stored as a JSON array in `data.json`, sitting next to `index.js` insi
 ```json
 { "id": 1, "description": "Buy groceries", "status": "Todo" }
 ```
-
-If `data.json` doesn't exist yet, it's created automatically on first run.
