@@ -16,9 +16,9 @@ A simple command-line task tracker built with Node.js. Add, update, delete, and 
 ```
 task-tracker/
 ├── package.json
-├── data.json        # Task storage (auto-created if missing)
 └── bin/
-    └── index.js     # CLI logic
+    ├── data.json       # Task storage (auto-created if missing)
+    └── index.js        # CLI logic
 ```
 
 ## Installation
