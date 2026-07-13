@@ -11,7 +11,7 @@ const args = process.argv.slice(2); // Slice to get only the arguments after the
 const FILE_PATH = path.join(__dirname, "data.json");
 
 if (!fs.existsSync(FILE_PATH)) {
-  fs.writeFileSync('data.json', JSON.stringify([]));
+  fs.writeFileSync(FILE_PATH, JSON.stringify([]));
   console.log("File Created!"); 
 }
 
